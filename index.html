@@ -1,747 +1,219 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="swiss-paper">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sridhar Reddy Guda | AI Developer & Python Backend Engineer</title>
-  <meta name="description" content="Portfolio of Sridhar Reddy Guda — AI Developer & Python Backend Engineer specializing in RAG pipelines, ChromaDB, Django, DRF, FastAPI, WebSockets, React, Docker, and Azure.">
-  <meta name="keywords" content="Sridhar Reddy Guda, AI Developer, Python Developer, Django, DRF, FastAPI, RAG, ChromaDB, WebSockets, React, Flutter, Dart, Docker, Azure, Hyderabad">
-  <meta property="og:title" content="Sridhar Reddy Guda — AI Developer & Python Backend Engineer">
-  <meta property="og:description" content="2+ years experience building AI-powered SaaS applications, RAG pipelines with ChromaDB, 50+ REST APIs, and Python/Django REST Framework backends.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sridhar8910.github.io/">
-  
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  
-  <!-- Fonts & Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sridhar Reddy Guda — AI Systems &amp; Python Backend Engineer</title>
+  <meta name="description" content="Dynamic engineering portfolio of Sridhar Reddy Guda — AI Systems & Python Backend Engineer specializing in RAG pipelines with ChromaDB, Django REST Framework, FastAPI, Flutter, React, Docker, and Azure." />
+  <meta name="keywords" content="Sridhar Reddy Guda, AI Engineer, RAG, ChromaDB, Python, Django, DRF, FastAPI, Flutter, React, Docker, Azure, Hyderabad" />
+  <meta property="og:title" content="Sridhar Reddy Guda — AI Systems & Python Backend Engineer" />
+  <meta property="og:description" content="Editorial, data-driven software engineering portfolio with interactive architecture trace, live API console, vector RAG engine, and live GitHub sync." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sridhar8910.github.io/sridhar8910/" />
+  <link rel="canonical" href="https://sridhar8910.github.io/sridhar8910/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="scroll-rule" aria-hidden="true"><div id="scroll-progress-bar"></div></div>
 
-  <!-- Canvas & Cursor Tracking -->
-  <canvas id="particle-canvas"></canvas>
-  <div id="cursor-glow"></div>
+  <!-- ===== ARCHITECTURAL MASTHEAD ===== -->
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a href="#about" class="masthead-brand" id="brand-mount" aria-label="Sridhar Reddy Guda Home">
+        <span class="masthead-wordmark">Sridhar Reddy Guda</span>
+      </a>
 
-  <!-- ===== HEADER ===== -->
-  <header class="header" id="header">
-    <div class="container nav-container">
-      <a href="#" class="logo"><i class="fa-solid fa-brain" style="color:var(--cyan)"></i> SRIDHAR.AI</a>
-      <nav class="nav-menu" id="nav-menu">
-        <a href="#about" class="nav-link active">About</a>
-        <a href="#architecture" class="nav-link">Architectures</a>
-        <a href="#api-sandbox" class="nav-link">API Sandbox</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#rag-demo" class="nav-link">RAG Simulator</a>
-        <a href="#contact" class="nav-link">Contact</a>
+      <div class="masthead-clock" id="masthead-clock-mount" aria-label="Local time in Hyderabad, India"></div>
+
+      <nav class="masthead-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#projects" class="masthead-link">Work</a>
+        <a href="#architecture" class="masthead-link">Labs</a>
+        <a href="#skills" class="masthead-link">Stack</a>
+        <a href="#experience" class="masthead-link">Experience</a>
+        <a href="#contact" class="masthead-link">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme">
-          <i class="fa-solid fa-moon"></i>
-          <i class="fa-solid fa-sun"></i>
+
+      <div class="masthead-controls">
+        <button type="button" class="mh-btn" data-action="open-palette" title="Command Palette (Ctrl+K)">⌘K</button>
+        <button type="button" class="mh-btn" data-action="toggle-paper-ink" title="Toggle Paper / Noir Ink theme">
+          <span id="theme-mode-label">Dark</span>
         </button>
-        <button class="sound-toggle-btn" id="sound-toggle" aria-label="Toggle sound effects" title="Audio Effects Toggle">
-          <i class="fa-solid fa-volume-xmark"></i>
-          <i class="fa-solid fa-volume-high" style="display:none;color:var(--cyan)"></i>
-        </button>
-        <a href="mailto:gudasridharreddy2002@gmail.com" class="btn btn-primary btn-sm nav-cta">
-          Hire Me <i class="fa-solid fa-arrow-right"></i>
-        </a>
-        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Menu">
-          <i class="fa-solid fa-bars"></i>
-        </button>
+        <button type="button" class="mh-btn mh-btn-solid" data-action="open-studio" title="Edit Portfolio Live">Edit</button>
+        <button type="button" class="mh-mobile-toggle" data-action="toggle-mobile-nav" aria-label="Menu" aria-expanded="false">Menu</button>
       </div>
     </div>
   </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="about">
-    <div class="container">
-      <div class="hero-layout">
-        <!-- Left: Text -->
-        <div class="hero-content">
-          <div class="hero-tag">
-            <span class="tag-dot"></span> AI Developer & Python Backend Specialist | Hyderabad & Remote
-          </div>
-          <h1>I'm <span class="hero-name">Sridhar Reddy Guda</span>,<br>AI & Backend Engineer.</h1>
-          <div class="hero-subtitle">
-            <span id="typed-text"></span><span class="typed-cursor">|</span>
-          </div>
-          <p class="hero-desc">
-            Software Engineer with 2+ years of experience architecting production AI systems, Retrieval-Augmented Generation (RAG) pipelines with ChromaDB, and 50+ REST APIs using Python, Django, and Django REST Framework (DRF), with Flutter & React frontends.
-          </p>
+  <main>
+    <!-- ===== HERO MONOGRAPH ===== -->
+    <section class="hero-band" id="about">
+      <div class="shell" id="hero-mount"></div>
+    </section>
 
-          <!-- Recruiter Stream Filter Bar -->
-          <div class="recruiter-role-filter">
-            <span class="filter-label"><i class="fa-solid fa-sliders"></i> Tailor View For Role:</span>
-            <div class="filter-pills">
-              <button class="role-pill active" data-role="all">All Specialties</button>
-              <button class="role-pill" data-role="ai">AI / RAG Engineer</button>
-              <button class="role-pill" data-role="backend">Python / Django Backend</button>
-              <button class="role-pill" data-role="fullstack">Full-Stack & Mobile</button>
-              <button class="role-pill" data-role="devops">DevOps & Cloud</button>
-            </div>
+    <!-- ===== 01 / SELECTED WORK & LIVE GITHUB ===== -->
+    <section class="editorial-section" id="projects">
+      <div class="shell">
+        <div class="section-rule-head">
+          <div>
+            <span class="mono-label">01 / SELECTED ENTERPRISE WORK</span>
+            <h2>Production Platforms</h2>
           </div>
-
-          <div class="hero-buttons">
-            <a href="#architecture" class="btn btn-primary">
-              <i class="fa-solid fa-diagram-project"></i> Explore System Architectures
-            </a>
-            <a href="#api-sandbox" class="btn btn-outline">
-              <i class="fa-solid fa-terminal"></i> Test Live API Sandbox
-            </a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat-item">
-              <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">REST APIs Delivered</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number" data-count="2">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number" data-count="3">0</span>
-              <span class="stat-label">Enterprise Platforms</span>
-            </div>
-          </div>
+          <p class="section-note">Three commercial SaaS systems architected across Python, Django REST, ChromaDB RAG, Flutter, React, and Azure. Select any row for the full engineering dossier.</p>
         </div>
-        
-        <!-- Right: Photo + Floating Badges -->
-        <div class="hero-visual">
-          <div class="hero-photo-wrapper">
-            <div class="photo-ring"></div>
-            <div class="photo-ring ring-2"></div>
-            <img src="avatar.jpg" alt="Sridhar Reddy Guda" class="hero-photo">
+
+        <div class="toolbar-rule" id="projects-controls-mount"></div>
+        <div class="dossier-list" id="projects-mount"></div>
+
+        <div class="github-block">
+          <div class="sub-rule-head">
+            <span>OPEN SOURCE &amp; REPOSITORIES</span>
+            <div class="gh-status-inline" id="github-sync-status"></div>
           </div>
-          <!-- Floating tech badges around photo -->
-          <div class="floating-badge badge-1" title="Python"><i class="fa-brands fa-python"></i></div>
-          <div class="floating-badge badge-2" title="ChromaDB Vector DB"><i class="fa-solid fa-database"></i></div>
-          <div class="floating-badge badge-3" title="Docker"><i class="fa-brands fa-docker"></i></div>
-          <div class="floating-badge badge-4" title="AI & RAG"><i class="fa-solid fa-brain"></i></div>
-          <div class="floating-badge badge-5" title="Flutter & Dart"><i class="fa-solid fa-mobile-screen"></i></div>
-          <div class="floating-badge badge-6" title="Azure VM"><i class="fa-solid fa-cloud"></i></div>
+          <div id="github-repos-mount"></div>
         </div>
       </div>
-      
-      <!-- Scroll indicator -->
-      <div class="scroll-indicator">
-        <div class="mouse-icon">
-          <div class="mouse-wheel"></div>
-        </div>
-        <span>Scroll to explore</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== MARQUEE TECH STRIP ===== -->
-  <section class="marquee-section">
-    <div class="marquee-track">
-      <div class="marquee-content">
-        <span>Python</span><span>Django & DRF</span><span>FastAPI</span><span>RAG Pipelines</span>
-        <span>ChromaDB Vector DB</span><span>LLM Integration</span><span>Flutter & Dart</span><span>React & Tailwind</span>
-        <span>Celery & Redis</span><span>Docker & Azure</span><span>PostgreSQL</span><span>django-ninja-extra</span>
-        <span>Pydantic</span><span>pytest</span><span>JWT & OAuth</span>
-        <!-- Duplicate for seamless loop -->
-        <span>Python</span><span>Django & DRF</span><span>FastAPI</span><span>RAG Pipelines</span>
-        <span>ChromaDB Vector DB</span><span>LLM Integration</span><span>Flutter & Dart</span><span>React & Tailwind</span>
-        <span>Celery & Redis</span><span>Docker & Azure</span><span>PostgreSQL</span><span>django-ninja-extra</span>
-        <span>Pydantic</span><span>pytest</span><span>JWT & OAuth</span>
-      </div>
-    </div>
-  </section>
+    <!-- ===== 02 / PRECISION ENGINEERING WORKBENCH ===== -->
+    <section class="editorial-section section-alt-paper" id="workbench-section">
+      <!-- Anchor targets preserved for README.md deep links -->
+      <span id="architecture" class="anchor-pin" aria-hidden="true"></span>
+      <span id="api-sandbox" class="anchor-pin" aria-hidden="true"></span>
+      <span id="rag-demo" class="anchor-pin" aria-hidden="true"></span>
 
-  <!-- ===== ABOUT / SNAPSHOT ===== -->
-  <section class="section" id="snapshot">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Engineering Pillars</h2>
-        <p>Core capabilities that power my AI applications and backend infrastructure.</p>
-      </div>
-      <div class="snapshot-grid">
-        <div class="cyber-card snapshot-card reveal" data-role-category="ai">
-          <div class="snap-icon"><i class="fa-solid fa-brain"></i></div>
-          <h3>RAG & LLM Integration</h3>
-          <p>Designed RAG pipelines with ChromaDB vector search to ground LLMs in domain knowledge. Implemented prompt engineering, ATS scoring, and automated AI interview workflows.</p>
-        </div>
-        <div class="cyber-card snapshot-card reveal" data-role-category="backend">
-          <div class="snap-icon"><i class="fa-solid fa-server"></i></div>
-          <h3>Scalable APIs (50+ Delivered)</h3>
-          <p>Architected RESTful endpoints using Python, Django, and Django REST Framework (DRF), optimizing PostgreSQL queries for high-throughput production workloads.</p>
-        </div>
-        <div class="cyber-card snapshot-card reveal" data-role-category="fullstack">
-          <div class="snap-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-          <h3>Flutter, Dart & React Frontend</h3>
-          <p>Engineered Flutter & Dart mobile apps for NeevPath and SoulSupport, and React with TailwindCSS for VerifiHireAI recruiter dashboards.</p>
-        </div>
-        <div class="cyber-card snapshot-card reveal" data-role-category="devops">
-          <div class="snap-icon"><i class="fa-solid fa-shield-halved"></i></div>
-          <h3>Security & Cloud DevOps</h3>
-          <p>Implemented JWT/OAuth2 authentication with multi-role RBAC boundaries. Containerized applications with Docker and deployed services on Azure Virtual Machines.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== MULTI-SYSTEM ARCHITECTURE VISUALIZER ===== -->
-  <section class="section section-alt" id="architecture">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Enterprise System Architectures</h2>
-        <p>Select a platform below to switch production data flows, component relationships, and inspect real backend code & metrics.</p>
-      </div>
-
-      <!-- Architecture Platform Switcher Tabs -->
-      <div class="arch-tabs reveal">
-        <button class="arch-tab-btn active" data-arch="neevpath">
-          <i class="fa-solid fa-graduation-cap"></i> NeevPath (Flutter & Dart + RAG Architecture)
-        </button>
-        <button class="arch-tab-btn" data-arch="verifihire">
-          <i class="fa-solid fa-user-check"></i> VerifiHireAI (React & Tailwind + LLM Pipeline)
-        </button>
-        <button class="arch-tab-btn" data-arch="soulsupport">
-          <i class="fa-solid fa-shield-halved"></i> SoulSupport (Flutter & Dart + Security)
-        </button>
-      </div>
-      
-      <!-- Interactive Diagram Container -->
-      <div class="arch-visualizer-container reveal">
-        <div class="arch-flow-diagram" id="arch-nodes-container">
-          <!-- Default: NeevPath Nodes -->
-          <div class="arch-node active-node" data-node="client">
-            <div class="node-badge">Mobile Frontend</div>
-            <div class="node-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-            <h4>Flutter & Dart App</h4>
-            <p>Cross-Platform ERP UI</p>
+      <div class="shell">
+        <div class="section-rule-head">
+          <div>
+            <span class="mono-label">02 / INTERACTIVE ENGINEERING WORKBENCH</span>
+            <h2>Inspect Live Systems</h2>
           </div>
-          <div class="arch-connector"><i class="fa-solid fa-chevron-right"></i></div>
-
-          <div class="arch-node" data-node="gateway">
-            <div class="node-badge">API Gateway</div>
-            <div class="node-icon"><i class="fa-solid fa-network-wired"></i></div>
-            <h4>Django REST Framework</h4>
-            <p>50+ REST APIs & JWT Auth</p>
-          </div>
-          <div class="arch-connector"><i class="fa-solid fa-chevron-right"></i></div>
-
-          <div class="arch-node" data-node="async">
-            <div class="node-badge">Async Tasks</div>
-            <div class="node-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
-            <h4>Celery Workers & Redis</h4>
-            <p>Non-blocking Job Queues</p>
-          </div>
-          <div class="arch-connector"><i class="fa-solid fa-chevron-right"></i></div>
-
-          <div class="arch-node" data-node="rag">
-            <div class="node-badge">Vector AI</div>
-            <div class="node-icon"><i class="fa-solid fa-microchip"></i></div>
-            <h4>ChromaDB RAG + LLM</h4>
-            <p>Doubt Clarification</p>
-          </div>
-          <div class="arch-connector"><i class="fa-solid fa-chevron-right"></i></div>
-
-          <div class="arch-node" data-node="cloud">
-            <div class="node-badge">DevOps & Cloud</div>
-            <div class="node-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
-            <h4>Docker on Azure VM</h4>
-            <p>PostgreSQL & CI/CD</p>
-          </div>
+          <p class="section-note">Trace real production topologies hop-by-hop, test editable Django REST payloads with JWT auth checks, or query the client-side vector RAG retriever.</p>
         </div>
 
-        <!-- Dynamic Inspector Panel -->
-        <div class="arch-inspector cyber-card" id="arch-inspector">
-          <div class="inspector-header">
-            <div class="inspector-title">
-              <span id="inspect-tag" class="tech-tag">Mobile Frontend</span>
-              <h3 id="inspect-title">Flutter & Dart Cross-Platform ERP Application</h3>
-            </div>
-            <div class="inspector-status"><span class="status-dot"></span> Active Component</div>
+        <div class="workbench-frame">
+          <div class="workbench-tabs" id="workbench-tabs-mount" role="tablist"></div>
+
+          <div class="wb-panel is-active" id="wb-panel-architecture" role="tabpanel">
+            <div id="architecture-mount"></div>
           </div>
-          <p id="inspect-desc" class="inspector-desc">
-            Cross-platform mobile application engineered with Flutter & Dart for students, teachers, parents, and school administrators. Connects directly to Python/Django REST Framework backend services.
-          </p>
-          <div class="code-terminal">
-            <div class="code-header">
-              <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-              <span id="inspect-filename" class="filename">neevpath_app.dart</span>
-            </div>
-            <pre class="code-body"><code id="inspect-code">// Flutter & Dart client requesting AI Doubt Clarification from Django REST API
-final response = await http.post(
-  Uri.parse('https://api.neevpath.com/v1/ai/clarify-doubt/'),
-  headers: {'Authorization': 'Bearer $jwtToken', 'Content-Type': 'application/json'},
-  body: jsonEncode({'student_id': 102, 'query': 'Explain Snell\'s Law in Physics'}),
-);</code></pre>
+          <div class="wb-panel" id="wb-panel-api-sandbox" role="tabpanel">
+            <div id="api-sandbox-mount"></div>
           </div>
-          <div class="inspector-metrics" id="inspect-metrics">
-            <div class="metric-box"><span>Response Latency</span><strong>&lt; 45ms</strong></div>
-            <div class="metric-box"><span>Mobile Stack</span><strong>Flutter & Dart</strong></div>
-            <div class="metric-box"><span>Backend Engine</span><strong>Django REST (DRF)</strong></div>
+          <div class="wb-panel" id="wb-panel-rag-demo" role="tabpanel">
+            <div id="rag-demo-mount"></div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== INTERACTIVE LIVE API SANDBOX ===== -->
-  <section class="section" id="api-sandbox">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Live API Sandbox & Endpoint Tester</h2>
-        <p>Test live Django REST Framework API endpoints from Sridhar's production backend microservices directly inside your browser.</p>
-      </div>
-
-      <div class="cyber-card api-sandbox-card reveal">
-        <div class="sandbox-controls">
-          <div class="endpoint-picker">
-            <span class="http-method-badge post">POST</span>
-            <select id="api-endpoint-select" class="form-control">
-              <option value="rag_query">/v1/ai/rag/clarify-doubt (ChromaDB RAG Pipeline)</option>
-              <option value="ats_score">/v1/recruitment/ats-match (LLM Resume Matcher)</option>
-              <option value="jwt_auth">/v1/auth/jwt-token (Multi-Tenant RBAC Guard)</option>
-              <option value="flutter_session">/v1/mobile/flutter-sync (Flutter Mobile API)</option>
-            </select>
+    <!-- ===== 03 / CAPABILITIES & TECHNICAL SPECIFICATION MATRIX ===== -->
+    <section class="editorial-section" id="snapshot">
+      <div class="shell">
+        <div class="section-rule-head">
+          <div>
+            <span class="mono-label">03 / CORE CAPABILITIES &amp; STACK</span>
+            <h2>Engineering Practice</h2>
           </div>
-          <button id="send-api-btn" class="btn btn-primary">
-            <i class="fa-solid fa-paper-plane"></i> Send API Request
-          </button>
+          <p class="section-note">Systems thinking from vector database retrieval and API contracts through mobile clients, containerized deployments, and automated regression testing.</p>
         </div>
 
-        <div class="sandbox-response-container">
-          <div class="sandbox-header">
-            <div class="response-status"><span id="api-status-code" class="status-200">200 OK</span> <span id="api-response-time" class="time-tag">28ms</span></div>
-            <div class="response-headers"><span class="header-tag">Content-Type: application/json</span> <span class="header-tag">Server: Gunicorn/Django REST</span></div>
+        <div class="pillars-strip" id="pillars-mount"></div>
+
+        <div id="skills" class="skills-subblock">
+          <div class="sub-rule-head">
+            <span>TECHNICAL SPECIFICATION MATRIX</span>
+            <span>FILTERABLE BY DOMAIN OR KEYWORD</span>
           </div>
-          <div class="code-terminal">
-            <pre class="code-body"><code id="api-response-body">{
-  "status": "success",
-  "backend_framework": "Django REST Framework (DRF)",
-  "query": "Explain Snell's Law in Physics",
-  "vector_search": {
-    "chromadb_collection": "neevpath_curriculum",
-    "retrieved_documents": 3,
-    "similarity_distance": 0.082
-  },
-  "llm_grounded_response": "Snell's Law defines the relationship between the angles of incidence and refraction...",
-  "timestamp": "2026-07-29T00:56:00.000Z"
-}</code></pre>
-          </div>
+          <div class="toolbar-rule" id="skills-controls-mount"></div>
+          <div id="skills-mount"></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== SKILLS ===== -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Technical Arsenal</h2>
-        <p>Technologies I leverage daily to engineer high-performance AI services and backend infrastructure.</p>
-      </div>
-      <div class="skills-tabs reveal">
-        <button class="tab-btn active" data-tab="ai-llm"><i class="fa-solid fa-brain"></i> AI & LLMs</button>
-        <button class="tab-btn" data-tab="backend"><i class="fa-solid fa-server"></i> Backend & APIs</button>
-        <button class="tab-btn" data-tab="frontend-realtime"><i class="fa-solid fa-mobile-screen"></i> Mobile & Frontend</button>
-        <button class="tab-btn" data-tab="databases"><i class="fa-solid fa-database"></i> Data & Async</button>
-        <button class="tab-btn" data-tab="devops-cloud"><i class="fa-solid fa-cloud"></i> DevOps & Cloud</button>
-      </div>
-
-      <!-- AI & LLMs -->
-      <div class="skills-content active" id="ai-llm">
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-microchip"></i></div><h4>RAG Pipelines</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-database"></i></div><h4>ChromaDB (Vector DB)</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-robot"></i></div><h4>LLM Integration</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-terminal"></i></div><h4>Prompt Engineering</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-file-contract"></i></div><h4>Resume Parsing & ATS</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-comments"></i></div><h4>AI Interview Workflows</h4><span class="skill-level">Production</span></div>
-      </div>
-
-      <!-- Backend & APIs -->
-      <div class="skills-content" id="backend">
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-brands fa-python"></i></div><h4>Python 3.x</h4><span class="skill-level">Expert</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-cubes"></i></div><h4>Django</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-gears"></i></div><h4>Django REST (DRF)</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-bolt"></i></div><h4>FastAPI & Flask</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-shield"></i></div><h4>REST API Design</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-check-double"></i></div><h4>Pydantic Schemas</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-key"></i></div><h4>JWT Authentication</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-user-shield"></i></div><h4>RBAC Security</h4><span class="skill-level">Advanced</span></div>
-      </div>
-
-      <!-- Mobile & Frontend -->
-      <div class="skills-content" id="frontend-realtime">
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-solid fa-mobile-screen"></i></div><h4>Flutter</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-solid fa-code"></i></div><h4>Dart</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-brands fa-react"></i></div><h4>React.js</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-solid fa-wind"></i></div><h4>TailwindCSS</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-solid fa-plug"></i></div><h4>WebSockets (WSS)</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="fullstack"><div class="skill-icon-wrap"><i class="fa-brands fa-js"></i></div><h4>JavaScript (ES6+)</h4><span class="skill-level">Advanced</span></div>
-      </div>
-
-      <!-- Data & Async -->
-      <div class="skills-content" id="databases">
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-leaf"></i></div><h4>PostgreSQL</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-database"></i></div><h4>MySQL</h4><span class="skill-level">Proficient</span></div>
-        <div class="cyber-card skill-item" data-role-category="ai"><div class="skill-icon-wrap"><i class="fa-solid fa-box-archive"></i></div><h4>ChromaDB Vector DB</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-gauge-high"></i></div><h4>Redis Cache</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-clock"></i></div><h4>Celery Workers</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-chart-line"></i></div><h4>Query Optimization</h4><span class="skill-level">Advanced</span></div>
-      </div>
-
-      <!-- DevOps & Cloud -->
-      <div class="skills-content" id="devops-cloud">
-        <div class="cyber-card skill-item" data-role-category="devops"><div class="skill-icon-wrap"><i class="fa-brands fa-docker"></i></div><h4>Docker Containerization</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="devops"><div class="skill-icon-wrap"><i class="fa-solid fa-cloud"></i></div><h4>Azure Virtual Machines</h4><span class="skill-level">Production</span></div>
-        <div class="cyber-card skill-item" data-role-category="devops"><div class="skill-icon-wrap"><i class="fa-solid fa-dharmachakra"></i></div><h4>Kubernetes (K8s)</h4><span class="skill-level">Exposure</span></div>
-        <div class="cyber-card skill-item" data-role-category="devops"><div class="skill-icon-wrap"><i class="fa-brands fa-linux"></i></div><h4>Linux & Bash</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="devops"><div class="skill-icon-wrap"><i class="fa-brands fa-git-alt"></i></div><h4>Git & GitHub Actions</h4><span class="skill-level">Advanced</span></div>
-        <div class="cyber-card skill-item" data-role-category="backend"><div class="skill-icon-wrap"><i class="fa-solid fa-vial"></i></div><h4>pytest & Unit Testing</h4><span class="skill-level">Advanced</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== EXPERIENCE ===== -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Professional Experience</h2>
-        <p>Commercial engineering roles delivering AI applications and backend platforms.</p>
-      </div>
-      <div class="timeline">
-        <!-- IndusInnovate Technologies -->
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"><span>01</span></div>
-          <div class="cyber-card timeline-content expanded">
-            <div class="timeline-header">
-              <div class="timeline-title">
-                <h3>Software Engineer — Python Backend & AI Integration</h3>
-                <div class="company"><i class="fa-solid fa-building"></i> IndusInnovate Technologies Pvt. Ltd., Hyderabad</div>
-              </div>
-              <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> April 2024 – June 2026</span>
-            </div>
-            <div class="timeline-tech-tags">
-              <span class="tech-tag">Python 3.x</span><span class="tech-tag">Django</span><span class="tech-tag">DRF</span>
-              <span class="tech-tag">RAG & ChromaDB</span><span class="tech-tag">Flutter & Dart</span><span class="tech-tag">React & Tailwind</span>
-              <span class="tech-tag">PostgreSQL</span><span class="tech-tag">Celery</span><span class="tech-tag">Redis</span>
-              <span class="tech-tag">Docker</span><span class="tech-tag">Azure VM</span><span class="tech-tag">pytest</span>
-            </div>
-            <div class="timeline-details">
-              <ul>
-                <li>Developed scalable backend services using Python, Django, and Django REST Framework (DRF) across 3 enterprise SaaS platforms.</li>
-                <li>Designed and maintained 50+ RESTful APIs for authentication, admin workflows, analytics, real-time messaging, and AI-driven features.</li>
-                <li>Integrated Large Language Models (LLMs) into production applications, including a Retrieval-Augmented Generation (RAG) pipeline with ChromaDB to ground AI responses in domain knowledge.</li>
-                <li>Engineered AI-driven features including resume parsing, ATS fit scoring, AI candidate interviews, and adaptive learning support engines.</li>
-                <li>Coordinated mobile integration with Flutter & Dart frontends for NeevPath and SoulSupport platforms.</li>
-                <li>Contributed React and TailwindCSS frontend features for VerifiHireAI recruiter dashboards and applicant tracking interfaces.</li>
-                <li>Wrote pytest unit test suites to validate backend business logic and ensure safe, zero-downtime continuous deployment.</li>
-                <li>Containerized applications using Docker and deployed services on Azure Virtual Machines, optimizing PostgreSQL/MySQL queries for performance.</li>
-              </ul>
-            </div>
-            <div class="timeline-expand-btn"><span>Details</span> <i class="fa-solid fa-chevron-down"></i></div>
+    <!-- ===== 04 / EXPERIENCE & CREDENTIALS ===== -->
+    <section class="editorial-section section-alt-paper" id="experience">
+      <div class="shell">
+        <div class="section-rule-head">
+          <div>
+            <span class="mono-label">04 / CAREER &amp; CREDENTIALS</span>
+            <h2>Experience &amp; Background</h2>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS ===== -->
-  <section class="section section-alt" id="projects">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Enterprise Projects</h2>
-        <p>Production SaaS platforms I've engineered from initial API design to AI feature deployment. Click any card to inspect project specs!</p>
-      </div>
-      <div class="projects-grid">
-        <!-- NeevPath -->
-        <div class="cyber-card project-card reveal clickable-project" data-project="neevpath" data-role-category="ai">
-          <div class="project-header-top">
-            <div class="project-icon-wrap"><i class="fa-solid fa-graduation-cap"></i></div>
-            <span class="project-badge">EdTech AI</span>
-          </div>
-          <h3>NeevPath — Smart School Management Platform</h3>
-          <div class="project-tagline"><i class="fa-solid fa-quote-left"></i> Where Education Evolves Digitally</div>
-          <p class="project-summary">School ERP & AI Assistant built with Flutter & Dart cross-platform mobile frontend and Python/Django REST Framework backend.</p>
-          <div class="project-highlights">
-            <ul>
-              <li><i class="fa-solid fa-circle-check"></i> Built cross-platform mobile apps for students, teachers, & parents using Flutter & Dart.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Built a RAG pipeline using ChromaDB for AI doubt clarification, delivering contextually grounded explanations.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Designed Django & DRF backend APIs with JWT-secured multi-role RBAC across 5 user portals.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Integrated Celery, Redis, PostgreSQL, & Docker on Azure VM.</li>
-            </ul>
-          </div>
-          <div class="project-footer">
-            <span class="project-lang"><span class="lang-dot python"></span> Flutter/Dart, Python, Django, DRF, RAG, ChromaDB</span>
-            <span class="click-more-tag">Inspect Specs <i class="fa-solid fa-arrow-right"></i></span>
-          </div>
+          <p class="section-note">Commercial production ownership backed by formal engineering education and verified certifications.</p>
         </div>
 
-        <!-- VerifiHireAI -->
-        <div class="cyber-card project-card reveal clickable-project" data-project="verifihire" data-role-category="ai">
-          <div class="project-header-top">
-            <div class="project-icon-wrap"><i class="fa-solid fa-user-check"></i></div>
-            <span class="project-badge">HRTech AI</span>
-          </div>
-          <h3>VerifiHireAI — Enterprise AI Recruitment Platform</h3>
-          <div class="project-tagline"><i class="fa-solid fa-quote-left"></i> Trust in Every Hire</div>
-          <p class="project-summary">LLM-assisted recruitment suite with React & TailwindCSS frontend and Python/Django REST Framework backend.</p>
-          <div class="project-highlights">
-            <ul>
-              <li><i class="fa-solid fa-circle-check"></i> Built React frontend styled with TailwindCSS for recruiter dashboards & applicant tracking.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Integrated LLMs for automated candidate evaluation, ATS vector scoring, & live interview summaries.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Designed backend REST APIs using Python, Django, DRF, & Celery async processing.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Deployed backend microservices using Docker on Azure VM.</li>
-            </ul>
-          </div>
-          <div class="project-footer">
-            <span class="project-lang"><span class="lang-dot python"></span> React, TailwindCSS, Python, Django, DRF, LLMs</span>
-            <span class="click-more-tag">Inspect Specs <i class="fa-solid fa-arrow-right"></i></span>
-          </div>
-        </div>
-
-        <!-- SoulSupport -->
-        <div class="cyber-card project-card reveal clickable-project" data-project="soulsupport" data-role-category="backend">
-          <div class="project-header-top">
-            <div class="project-icon-wrap"><i class="fa-solid fa-heart-pulse"></i></div>
-            <span class="project-badge">Mental Health SaaS</span>
-          </div>
-          <h3>SoulSupport — Human Emotional Support Platform</h3>
-          <div class="project-tagline"><i class="fa-solid fa-quote-left"></i> You're Not Alone</div>
-          <p class="project-summary">Secure emotional wellbeing portal with Flutter & Dart cross-platform frontend and Python/Django REST Framework backend.</p>
-          <div class="project-highlights">
-            <ul>
-              <li><i class="fa-solid fa-circle-check"></i> Developed Flutter & Dart cross-platform mobile apps for encrypted, private support sessions.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Engineered Django REST Framework APIs for private conversations, notifications, & moderation.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Enforced strict JWT authentication and granular RBAC across user, support, & admin roles.</li>
-              <li><i class="fa-solid fa-circle-check"></i> Optimized PostgreSQL queries for encrypted conversation history & low latency.</li>
-            </ul>
-          </div>
-          <div class="project-footer">
-            <span class="project-lang"><span class="lang-dot python"></span> Flutter/Dart, Python, Django REST, PostgreSQL, RBAC</span>
-            <span class="click-more-tag">Inspect Specs <i class="fa-solid fa-arrow-right"></i></span>
-          </div>
+        <div class="career-ledger" id="experience-mount"></div>
+        <div id="certifications" class="credentials-wrap">
+          <div id="credentials-mount"></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== INTERACTIVE RAG SIMULATOR ===== -->
-  <section class="section" id="rag-demo">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Interactive RAG Simulator</h2>
-        <p>Test my Retrieval-Augmented Generation pipeline live on the page to see how ChromaDB vector retrieval and LLM context grounding work in production.</p>
-      </div>
+    <!-- ===== 05 / CONTACT ===== -->
+    <section class="editorial-section" id="contact">
+      <div class="shell" id="contact-mount"></div>
+    </section>
+  </main>
 
-      <div class="cyber-card rag-simulator-card reveal">
-        <div class="sim-header">
-          <div class="sim-title">
-            <i class="fa-solid fa-robot" style="color:var(--cyan)"></i>
-            <span>RAG Query Execution Engine (ChromaDB + LLM)</span>
-          </div>
-          <div class="sim-status"><span class="status-dot"></span> Pipeline Ready</div>
-        </div>
+  <footer class="site-footer" id="footer-mount"></footer>
 
-        <!-- Query Selector -->
-        <div class="sim-controls">
-          <label for="rag-query-select">Select a Sample Query:</label>
-          <select id="rag-query-select" class="form-control">
-            <option value="ats">How does VerifiHireAI compute candidate ATS fit scores using LLMs?</option>
-            <option value="rag">How is ChromaDB integrated into NeevPath for student doubt clarification?</option>
-            <option value="websockets">How do Django Channels and Redis handle WebSockets in real time?</option>
-            <option value="auth">How is multi-role RBAC secured using JWT tokens?</option>
-          </select>
-          <button id="run-rag-btn" class="btn btn-primary">
-            <i class="fa-solid fa-play"></i> Run RAG Pipeline
-          </button>
-        </div>
-
-        <!-- Live Pipeline Visualization Steps -->
-        <div class="sim-pipeline-steps">
-          <div class="sim-step" id="step-1">
-            <div class="step-num">1</div>
-            <div class="step-text">Embedding Generation & Vectorization</div>
-          </div>
-          <div class="sim-step" id="step-2">
-            <div class="step-num">2</div>
-            <div class="step-text">ChromaDB Vector Similarity Search</div>
-          </div>
-          <div class="sim-step" id="step-3">
-            <div class="step-num">3</div>
-            <div class="step-text">Context Prompt Augmentation</div>
-          </div>
-          <div class="sim-step" id="step-4">
-            <div class="step-num">4</div>
-            <div class="step-text">LLM Response Generation</div>
-          </div>
-        </div>
-
-        <!-- RAG Output Console -->
-        <div class="sim-console">
-          <div class="console-header">
-            <span><i class="fa-solid fa-terminal"></i> Vector DB Search Results & Augmented Prompt</span>
-            <span id="sim-timer">Elapsed: 0ms</span>
-          </div>
-          <div class="console-body" id="sim-console-output">
-            <div class="console-placeholder">
-              <i class="fa-solid fa-circle-info"></i> Click <strong>"Run RAG Pipeline"</strong> above to see vector similarity search results, distance scores, and LLM generated output in real time.
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== EDUCATION & CERTIFICATIONS ===== -->
-  <section class="section section-alt" id="certifications">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Education & Certifications</h2>
-        <p>Academic credentials and verified technical certifications.</p>
-      </div>
-
-      <div class="edu-cert-grid">
-        <!-- Education -->
-        <div class="cyber-card edu-card reveal">
-          <div class="card-badge"><i class="fa-solid fa-user-graduate"></i> Degree</div>
-          <h3>B.Tech — Electrical & Electronics Engineering</h3>
-          <div class="institution">ACE Engineering College, Hyderabad</div>
-          <div class="year"><i class="fa-solid fa-calendar"></i> 2020 – 2024</div>
-          <p>Graduated with strong foundations in object-oriented programming, data structures, algorithms, circuit analysis, and software engineering principles.</p>
-        </div>
-
-        <!-- Certifications -->
-        <div class="cyber-card certs-card reveal">
-          <div class="card-badge"><i class="fa-solid fa-certificate"></i> Verified Badges</div>
-          <h3>Professional Certifications</h3>
-          <ul class="cert-list">
-            <li>
-              <div class="cert-icon"><i class="fa-brands fa-windows" style="color:#0078D4"></i></div>
-              <div class="cert-info"><strong>AZ-900: Microsoft Azure Fundamentals</strong><span>Microsoft — In Progress</span></div>
-            </li>
-            <li>
-              <div class="cert-icon"><i class="fa-brands fa-docker" style="color:#2496ED"></i></div>
-              <div class="cert-info"><strong>Docker Fundamentals</strong><span>Docker & DevOps — In Progress</span></div>
-            </li>
-            <li>
-              <div class="cert-icon"><i class="fa-solid fa-database" style="color:var(--cyan)"></i></div>
-              <div class="cert-info"><strong>SQL (Basic & Intermediate)</strong><span>HackerRank Verified Certification</span></div>
-            </li>
-            <li>
-              <div class="cert-icon"><i class="fa-brands fa-python" style="color:#3572A5"></i></div>
-              <div class="cert-info"><strong>Python Basic Certification</strong><span>HackerRank Verified Certification</span></div>
-            </li>
-            <li>
-              <div class="cert-icon"><i class="fa-solid fa-laptop-code" style="color:var(--magenta)"></i></div>
-              <div class="cert-info"><strong>Complete Python Bootcamp & Scientific Research</strong><span>Udemy Advanced Python Credentials</span></div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2>Let's Connect</h2>
-        <p>Open to Python Backend, AI Developer, GenAI Engineer, Full-Stack Developer, and Software Engineer roles.</p>
-      </div>
-      <div class="contact-layout reveal">
-        <div class="contact-info">
-          <div class="cyber-card contact-method">
-            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-text">
-              <h4>Email</h4>
-              <p><a href="mailto:gudasridharreddy2002@gmail.com">gudasridharreddy2002@gmail.com</a></p>
-            </div>
-          </div>
-          <div class="cyber-card contact-method">
-            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
-            <div class="contact-text">
-              <h4>Phone</h4>
-              <p><a href="tel:+918106707735">+91 8106707735</a></p>
-            </div>
-          </div>
-          <div class="cyber-card contact-method">
-            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-            <div class="contact-text">
-              <h4>LinkedIn</h4>
-              <p><a href="https://linkedin.com/in/sridhar-reddy-guda-161a7b223" target="_blank">sridhar-reddy-guda</a></p>
-            </div>
-          </div>
-          <div class="cyber-card contact-method">
-            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
-            <div class="contact-text">
-              <h4>GitHub</h4>
-              <p><a href="https://github.com/sridhar8910" target="_blank">github.com/sridhar8910</a></p>
-            </div>
-          </div>
-          <div class="cyber-card contact-method">
-            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="contact-text">
-              <h4>Location</h4>
-              <p>Hyderabad, India (Open to Remote & Relocation)</p>
-            </div>
-          </div>
-        </div>
-
-        <form class="cyber-card contact-form" id="contact-form">
-          <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Your Email</label>
-            <input type="email" id="email" class="form-control" placeholder="john@company.com" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" class="form-control" placeholder="Hi Sridhar, I'd like to discuss a software engineering opportunity at..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary form-submit-btn">
-            <i class="fa-solid fa-paper-plane"></i> Send Message
-          </button>
-          <div class="submit-success-msg" id="success-msg">
-            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you promptly.
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECT MODAL DIALOG ===== -->
-  <div class="project-modal-backdrop" id="project-modal">
-    <div class="project-modal-content cyber-card">
-      <button class="modal-close-btn" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
-      <div class="modal-body" id="modal-body-content">
-        <!-- Dynamic content injected via JS -->
-      </div>
+  <!-- ===== CASE STUDY MODAL ===== -->
+  <div class="overlay-modal" id="project-modal" role="dialog" aria-modal="true" aria-label="Technical Case Study">
+    <div class="overlay-backdrop" data-action="close-project-modal"></div>
+    <div class="modal-sheet">
+      <button type="button" class="sheet-close" data-action="close-project-modal" aria-label="Close case study">Close ✕</button>
+      <div id="project-modal-body"></div>
     </div>
   </div>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <div class="footer-top">
-        <div class="footer-logo"><i class="fa-solid fa-brain" style="color:var(--cyan)"></i> SRIDHAR.AI</div>
-        <div class="footer-social">
-          <a href="mailto:gudasridharreddy2002@gmail.com" class="social-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="tel:+918106707735" class="social-link" title="Phone"><i class="fa-solid fa-phone"></i></a>
-          <a href="https://linkedin.com/in/sridhar-reddy-guda-161a7b223" class="social-link" title="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://github.com/sridhar8910" class="social-link" title="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+  <!-- ===== LIVE ATS RESUME MODAL ===== -->
+  <div class="overlay-modal" id="resume-modal" role="dialog" aria-modal="true" aria-label="Live ATS Resume">
+    <div class="overlay-backdrop" data-action="close-resume"></div>
+    <div class="modal-sheet modal-sheet-wide">
+      <div class="resume-bar">
+        <span>LIVE ATS RESUME · SYNCED WITH PORTFOLIO DATA</span>
+        <div class="resume-bar-actions">
+          <button type="button" class="btn-arch btn-arch-primary btn-compact" data-action="print-resume">Print / Save PDF</button>
+          <button type="button" class="btn-arch btn-arch-outline btn-compact" data-action="close-resume">Close ✕</button>
         </div>
       </div>
-      <div class="footer-divider"></div>
-      <p class="footer-text">&copy; 2026 Sridhar Reddy Guda. Engineered with <i class="fa-solid fa-heart" style="color:var(--magenta)"></i> using Python, Django REST Framework (DRF), RAG, Flutter & React.</p>
+      <div id="resume-modal-body"></div>
     </div>
-  </footer>
+  </div>
 
-  <script src="script.js"></script>
+  <!-- ===== LIVE STUDIO CMS DRAWER ===== -->
+  <div class="drawer-backdrop" id="studio-backdrop" data-action="close-studio"></div>
+  <aside class="studio-drawer" id="studio-drawer" aria-label="Live Portfolio Editor">
+    <div class="studio-header">
+      <div>
+        <span class="mono-label">LIVE PORTFOLIO STUDIO</span>
+        <h3>Dynamic Content &amp; Theme Editor</h3>
+      </div>
+      <button type="button" class="mh-btn" data-action="close-studio" aria-label="Close Editor">✕</button>
+    </div>
+    <div class="studio-tabs" id="studio-tabs" role="tablist"></div>
+    <div class="studio-body" id="studio-body"></div>
+  </aside>
+
+  <!-- ===== COMMAND PALETTE (Ctrl+K) ===== -->
+  <div class="cmd-overlay" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="overlay-backdrop" data-action="close-palette"></div>
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <span class="mono-label">CMD /</span>
+        <input type="text" id="cmd-palette-input" placeholder="Navigate, switch theme, filter role, open Studio..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-palette-list"></div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast-banner" id="toast-banner" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./script.js"></script>
 </body>
 </html>
